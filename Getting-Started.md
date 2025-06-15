@@ -16,6 +16,11 @@
      ```bash
      python app.py
      ```
+     or alternatively, while in the backend folder:
+     ```bash
+     flask run
+     ```
+
 - **Docker Setup (OPTIONAL)**:
   - Build and run the Docker container:
     ```bash
