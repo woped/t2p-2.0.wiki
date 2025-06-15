@@ -17,6 +17,7 @@
      python app.py
      ```
      or alternatively, while in the backend folder:
+
      ```bash
      flask run
      ```
