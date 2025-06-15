@@ -1,5 +1,5 @@
 
-**Description**: This page explains how to set up the application and get it running.
+**Description**: This page explains how to set up the application for Developement purposes
 
 **Content**:
 - **Prerequisites**:
