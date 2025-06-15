@@ -20,5 +20,5 @@
 - **Generate HTML Coverage Report**:
   ```bash
   coverage html
-  ```
+  
 ```
