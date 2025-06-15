@@ -16,7 +16,7 @@
      ```bash
      python app.py
      ```
-- **Docker Setup**:
+- **Docker Setup (OPTIONAL)**:
   - Build and run the Docker container:
     ```bash
     docker build -t my_flask_app .
