@@ -2,7 +2,7 @@
 
 ---
 
-- [*Home*](Home)
-- [*Getting Started*](Getting-Started)
-- [*Endpoints*](Endpoints)
-- [*Running Tests*](Running-Tests)
+- #[**Home**](Home)
+- #[**Getting Started**](Getting-Started)
+- #[**Endpoints**](Endpoints)
+- #[**Running Tests**](Running-Tests)
